@@ -1,0 +1,10 @@
+# Secure uploads directory
+# Block PHP files from executing
+<FilesMatch "\.php$">
+    Deny from all
+</FilesMatch>
+
+# Allow common file types
+<FilesMatch "\.(jpg|jpeg|png|gif|pdf|doc|docx|txt|mp3|mp4|wav|ogg|webm)$">
+    Allow from all
+</FilesMatch>

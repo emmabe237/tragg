@@ -1,0 +1,33 @@
+{
+  "servers": {
+    "codebase": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "c:\\Users\\DeKkO_gH\\.vscode\\extensions\\flocca.flocca-0.1.24\\resources\\servers\\codebase\\server.js"
+      ]
+    },
+    "playwright": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\DeKkO_gH\\.vscode\\extensions\\flocca.flocca-0.1.24\\resources\\servers\\playwright\\server.js"
+      ],
+      "env": {
+        "FLOCCA_USER_ID": "1c895b39-b2a6-4495-806f-9bf03a3ea8f7",
+        "FLOCCA_PROXY_URL": "https://api.flocca.app/proxy/playwright"
+      },
+      "type": "stdio"
+    },
+    "pytest": {
+      "command": "python3",
+      "args": [
+        "c:\\Users\\DeKkO_gH\\.vscode\\extensions\\flocca.flocca-0.1.24\\resources\\servers\\pytest\\server.py"
+      ],
+      "env": {
+        "FLOCCA_USER_ID": "1c895b39-b2a6-4495-806f-9bf03a3ea8f7",
+        "FLOCCA_PROXY_URL": "https://api.flocca.app/proxy/pytest"
+      },
+      "type": "stdio"
+    }
+  }
+}
